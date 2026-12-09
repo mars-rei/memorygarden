@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #F8F4E9;
+  --color-dark-green: #376A53;
+  --color-light-green: #808B63;
+}
+
+@theme {
+  --font-itim: 'Itim', sans-serif;
+  --font-sfpro: 'SF Pro', sans-serif;
+
+  --color-primary: #F8F4E9;
+  --color-darkest-green: #19382F;
+  --color-dark-green: #376A53;
+  --color-light-green: #808B63;
+}
+
+.scrollbar-hide::-webkit-scrollbar { 
+  display: none;
+}
+
+.scrollbar-hide { 
+  -ms-overflow-style: none; 
+  scrollbar-width: none; 
+}
+
+body {
+  background-color: var(--color-primary);
+  color: var(--color-dark-green);
+}
+
+button {
+  background-color: var(--color-darkest-green);
+  color: var(--color-primary);
+}
+
+@font-face {
+  font-family: 'Itim';
+  src: url('./assets/fonts/Itim-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'SF Pro';
+  src: url('./assets/fonts/SF-Pro-Display-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
