@@ -10,6 +10,8 @@ import french from '../assets/icons/france-flag.svg';
 import german from '../assets/icons/germany-flag.svg';
 import italian from '../assets/icons/italy-flag.svg';
 
+import left from '../assets/icons/chevron-left.svg';
+
 const Onboarding = () => {
   return (
     <>
@@ -64,6 +66,11 @@ const Onboarding = () => {
 
             <div id="onboarding-language" className="flex flex-col items-center h-dvh w-full justify-between overflow-hidden py-24 px-4">
                 <div className="space-y-4 flex flex-col items-center">
+                    <div className="flex w-full items-center cursor-pointer">
+                        <img className="w-6 h-6" src={left} />
+                        <p className="text-2xl font-medium text-[#C38B2C]">Back</p>
+                    </div>
+
                     <div className="w-md space-y-2">
                         <p className="text-xl text-black">Step 2 out of 2</p>
                         <div className="relative w-full">
