@@ -64,11 +64,11 @@ const Onboarding = () => {
                 </button>
             </div> */}
 
-            <div id="onboarding-language" className="flex flex-col items-center h-dvh w-full justify-between overflow-hidden py-24 px-4">
+            {/* <div id="onboarding-language" className="flex flex-col items-center h-dvh w-full justify-between overflow-hidden py-24 px-4">
                 <div className="space-y-4 flex flex-col items-center">
                     <div className="flex w-full items-center cursor-pointer">
                         <img className="w-6 h-6" src={left} />
-                        <p className="text-2xl font-medium text-[#C38B2C]">Back</p>
+                        <p className="text-2xl text-[#C38B2C]">Back</p>
                     </div>
 
                     <div className="w-md space-y-2">
@@ -126,6 +126,63 @@ const Onboarding = () => {
 
                 <button className="flex mx-auto w-sm p-2 justify-center items-center gap-x-2 rounded-full">
                     <span class="text-lg">Next</span>
+                </button>
+            </div> */}
+
+            <div id="onboarding-code" className="flex flex-col items-center h-dvh w-full justify-between overflow-hidden py-24 px-4">
+                <div className="space-y-4 flex flex-col items-center">
+                    <div className="flex w-full items-center cursor-pointer">
+                        <img className="w-6 h-6" src={left} />
+                        <p className="text-2xl text-[#C38B2C]">Back</p>
+                    </div>
+
+                    <div className="w-md space-y-2">
+                        <p className="text-xl text-black">Step 3 out of 3</p>
+                        <div className="relative w-full">
+                            <hr className="border-2 w-full rounded-full border-[#DEDBD2]" />
+                            <hr className="border-2 w-full rounded-full border-[#C38B2C] absolute top-0 left-0" />
+                        </div>
+                    </div>
+
+                    <div className="flex flex-col justify-left w-sm space-y-2">
+                        <h1 className="text-3xl font-medium">Enter your 4-digit code</h1>
+                        <p className="text-black">Ask the person you’re caring for for their garden code</p>
+                    </div>
+
+                    <div className="flex justify-between gap-4 w-sm">
+                        <input
+                            type="text"
+                            inputMode="numeric"
+                            maxLength={1}
+                            placeholder=" "
+                            className="w-20 h-24 text-center text-3xl rounded-xl border-light-green border-3 focus:outline-none not-placeholder-shown:border-[#C38B2C] not-placeholder-shown:bg-[#FFE9C4]"
+                        />
+                        <input
+                            type="text"
+                            inputMode="numeric"
+                            maxLength={1}
+                            placeholder=" "
+                            className="w-20 h-24 text-center text-3xl rounded-xl border-light-green border-3 focus:outline-none not-placeholder-shown:border-[#C38B2C] not-placeholder-shown:bg-[#FFE9C4]"
+                        />
+                        <input
+                            type="text"
+                            inputMode="numeric"
+                            maxLength={1}
+                            placeholder=" "
+                            className="w-20 h-24 text-center text-3xl rounded-xl border-light-green border-3 focus:outline-none not-placeholder-shown:border-[#C38B2C] not-placeholder-shown:bg-[#FFE9C4]"
+                        />
+                        <input
+                            type="text"
+                            inputMode="numeric"
+                            maxLength={1}
+                            placeholder=" "
+                            className="w-20 h-24 text-center text-3xl rounded-xl border-light-green border-3 focus:outline-none not-placeholder-shown:border-[#C38B2C] not-placeholder-shown:bg-[#FFE9C4]"
+                        />
+                        </div>
+                    </div>
+
+                <button className="flex mx-auto w-sm p-2 justify-center items-center gap-x-2 rounded-full">
+                    <span class="text-lg">Link</span>
                 </button>
             </div>
         </div>

@@ -46,6 +46,15 @@ button.option {
   background-color: #FFE9C4;
 }
 
+input {
+  color: black;
+}
+
+input:active, input:focus {
+  border-color: #C38B2C;
+  background-color: #FFE9C4;
+}
+
 @font-face {
   font-family: 'Itim';
   src: url('./assets/fonts/Itim-Regular.ttf') format('truetype');
