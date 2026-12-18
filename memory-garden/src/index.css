@@ -33,6 +33,17 @@ body {
 button {
   background-color: var(--color-darkest-green);
   color: var(--color-primary);
+  cursor: pointer;
+}
+
+button.option {
+  border-color: var(--color-light-green);
+  background-color: var(--color-primary);
+}
+
+.option:hover {
+  border-color: #C38B2C;
+  background-color: #FFE9C4;
 }
 
 @font-face {
